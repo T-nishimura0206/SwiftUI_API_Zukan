@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "07_Animation系/phaseAnimator.md",
+                "file": "11_Drawing系/Canvas.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "phaseAnimator"
+              "title": "Canvas"
             }
           }
         ]
@@ -171,10 +171,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "07_Animation系/phaseAnimator.md"
+                "file": "11_Drawing系/Canvas.md"
               },
               "icon": "lucide-info",
-              "title": "phaseAnimatorのファイルプロパティ"
+              "title": "Canvasのファイルプロパティ"
             }
           }
         ],
@@ -199,32 +199,34 @@
   },
   "active": "2721237b5c5b6fff",
   "lastOpenFiles": [
-    "07_Animation系/matchedGeometryEffect.md",
-    "07_Animation系/phaseAnimator.md",
-    "07_Animation系/transition.md",
-    "07_Animation系/animation.md",
-    "07_Animation系/withAnimation.md",
-    "06_Modifier系/ignoresSafeArea.md",
-    "06_Modifier系/safeAreaInset.md",
-    "06_Modifier系/scrollIndicators.md",
-    "06_Modifier系/scrollTransition.md",
-    "06_Modifier系/scrollPosition.md",
-    "06_Modifier系/scrollTargetLayout.md",
-    "06_Modifier系/disabled.md",
-    "06_Modifier系/allowsHitTesting.md",
-    "06_Modifier系/redacted.md",
-    "06_Modifier系/hidden.md",
-    "06_Modifier系/lineSpacing.md",
-    "06_Modifier系/kerning.md",
-    "06_Modifier系/italic.md",
-    "06_Modifier系/fontWeight.md",
-    "06_Modifier系/font.md",
-    "06_Modifier系/blendMode.md",
-    "06_Modifier系/blur.md",
-    "06_Modifier系/shadow.md",
-    "06_Modifier系/containerShape.md",
-    "06_Modifier系/cornerRadius.md",
-    "06_Modifier系/mask.md",
+    "無題のファイル.md",
+    "11_Drawing系/Canvas.md",
+    "13_iOS17〜26で重要/ViewThatFits.md",
+    "13_iOS17〜26で重要/AnyLayout.md",
+    "13_iOS17〜26で重要/scrollTransition.md",
+    "13_iOS17〜26で重要/scrollTargetBehavior.md",
+    "13_iOS17〜26で重要/scrollPosition.md",
+    "13_iOS17〜26で重要/無題のフォルダ",
+    "13_iOS17〜26で重要/@Bindable.md",
+    "13_iOS17〜26で重要/@Observable.md",
+    "12_Async系/TimelineView.md",
+    "12_Async系/refreshable.md",
+    "11_Drawing系/InsettableShape.md",
+    "11_Drawing系/Capsule.md",
+    "11_Drawing系/Circle.md",
+    "11_Drawing系/RoundedRectangle.md",
+    "11_Drawing系/Rectangle.md",
+    "11_Drawing系/Path.md",
+    "11_Drawing系/Shape.md",
+    "10_Environment系/accessibilityReduceMotion.md",
+    "10_Environment系/dynamicTypeSize.md",
+    "10_Environment系/calendar.md",
+    "10_Environment系/locale.md",
+    "10_Environment系/openURL.md",
+    "10_Environment系/colorScheme.md",
+    "10_Environment系/scenePhase.md",
+    "10_Environment系/dismiss.md",
+    "08_Interaction系/無題のフォルダ",
     "imgaes/SwiftUIEyeCatch.jpg",
     "imgaes",
     "13_iOS17〜26で重要",
@@ -233,8 +235,6 @@
     "10_Environment系",
     "09_Lifecycle系",
     "08_Interaction系",
-    "07_Animation系",
-    "06_Modifier系",
-    "05_State管理系"
+    "07_Animation系"
   ]
 }
