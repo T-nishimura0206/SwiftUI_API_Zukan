@@ -199,6 +199,7 @@
   },
   "active": "5311f28b1f6e996b",
   "lastOpenFiles": [
+    "SwiftUIEyeCatch.jpg",
     "13_iOS17〜26で重要",
     "12_Async系",
     "11_Drawing系",
@@ -208,7 +209,6 @@
     "07_Animation系",
     "06_Modifier系",
     "05_State管理系",
-    "04_Navigation系",
-    "03_Container系"
+    "04_Navigation系"
   ]
 }
