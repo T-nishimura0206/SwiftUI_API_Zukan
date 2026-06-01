@@ -1,4 +1,4 @@
-![[SwiftUIEyeCatch.jpg|658]]
+![[SwiftUIEyeCatch.jpg]]
 
 # 図鑑を作る理由
 ## 1. SwiftUIの世界をもっと知り、好きになるため
