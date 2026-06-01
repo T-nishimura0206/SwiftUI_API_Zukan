@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01_View系/DisclosureGroup.md",
+                "file": "07_Animation系/phaseAnimator.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DisclosureGroup"
+              "title": "phaseAnimator"
             }
           }
         ]
@@ -171,10 +171,10 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "01_View系/DisclosureGroup.md"
+                "file": "07_Animation系/phaseAnimator.md"
               },
               "icon": "lucide-info",
-              "title": "DisclosureGroupのファイルプロパティ"
+              "title": "phaseAnimatorのファイルプロパティ"
             }
           }
         ],
@@ -199,32 +199,32 @@
   },
   "active": "2721237b5c5b6fff",
   "lastOpenFiles": [
-    "01_View系/GroupBox.md",
-    "01_View系/DisclosureGroup.md",
-    "01_View系/LabeledContent.md",
-    "01_View系/Gauge.md",
-    "01_View系/ContentUnavailableView.md",
-    "01_View系/ShareLink.md",
-    "01_View系/Menu.md",
-    "01_View系/Link.md",
-    "01_View系/DataPicker.md",
-    "01_View系/TextEditor.md",
-    "03_Container系/popover.md",
-    "03_Container系/fullScreenCover.md",
-    "03_Container系/sheet.md",
-    "03_Container系/NavigationStack, NavigationLink.md",
-    "03_Container系/TabView.md",
-    "02_Layout系/LazyHGrid.md",
-    "02_Layout系/LazyVGrid.md",
-    "02_Layout系/Grid.md",
-    "02_Layout系/Divider.md",
-    "02_Layout系/Spacer.md",
-    "02_Layout系/ZStack.md",
-    "02_Layout系/HStack.md",
-    "02_Layout系/VStack.md",
-    "01_View系/ProgressView.md",
-    "01_View系/Slider.md",
-    "01_View系/Picker.md",
+    "07_Animation系/matchedGeometryEffect.md",
+    "07_Animation系/phaseAnimator.md",
+    "07_Animation系/transition.md",
+    "07_Animation系/animation.md",
+    "07_Animation系/withAnimation.md",
+    "06_Modifier系/ignoresSafeArea.md",
+    "06_Modifier系/safeAreaInset.md",
+    "06_Modifier系/scrollIndicators.md",
+    "06_Modifier系/scrollTransition.md",
+    "06_Modifier系/scrollPosition.md",
+    "06_Modifier系/scrollTargetLayout.md",
+    "06_Modifier系/disabled.md",
+    "06_Modifier系/allowsHitTesting.md",
+    "06_Modifier系/redacted.md",
+    "06_Modifier系/hidden.md",
+    "06_Modifier系/lineSpacing.md",
+    "06_Modifier系/kerning.md",
+    "06_Modifier系/italic.md",
+    "06_Modifier系/fontWeight.md",
+    "06_Modifier系/font.md",
+    "06_Modifier系/blendMode.md",
+    "06_Modifier系/blur.md",
+    "06_Modifier系/shadow.md",
+    "06_Modifier系/containerShape.md",
+    "06_Modifier系/cornerRadius.md",
+    "06_Modifier系/mask.md",
     "imgaes/SwiftUIEyeCatch.jpg",
     "imgaes",
     "13_iOS17〜26で重要",
